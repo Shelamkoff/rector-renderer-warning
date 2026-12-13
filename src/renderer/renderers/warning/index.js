@@ -11,8 +11,8 @@ const ICON_WARNING = `<svg xmlns="http://www.w3.org/2000/svg" width="20" height=
 /**
  * Warning block renderer
  * @param {string} classPrefix
- * @param {Record<string, import('../../../shared/localeTypes').LocaleValue>} _locale
- * @returns {import('../../runtimeTypes.js').BlockRendererDefinition<import('../../../shared/blockDataTypes.js').WarningBlock>}
+ * @param {Record<string, import('@shelamkoff/rector-model/shared/localeTypes.js').LocaleValue>} _locale
+ * @returns {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').BlockRendererDefinition<import('@shelamkoff/rector-model/shared/blockDataTypes.js').WarningBlock>}
  */
 export function createWarningRenderer(classPrefix, _locale) {
     return {
@@ -21,8 +21,8 @@ export function createWarningRenderer(classPrefix, _locale) {
         styles: [styles],
 
         /**
-         * @param {import('../../../shared/blockDataTypes.js').WarningBlock} block
-         * @param {import('../../runtimeTypes.js').InlineParser} parseInline
+         * @param {import('@shelamkoff/rector-model/shared/blockDataTypes.js').WarningBlock} block
+         * @param {import('@shelamkoff/rector-model/renderer/runtimeTypes.js').InlineParser} parseInline
          * @returns {HTMLElement}
          */
         render(block, parseInline, context = { ownerDocument: globalThis.document }) {
